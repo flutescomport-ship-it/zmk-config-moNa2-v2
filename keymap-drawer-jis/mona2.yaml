@@ -103,7 +103,7 @@ layers:
   - '}'
   - '|'
   - _
-  - '~'
+  - AC FORWARD
   - '&mkp MB1'
   - '&mkp MB2'
   - {t: ^, s: '~', type: sym_by_sym}
@@ -113,16 +113,16 @@ layers:
   - F3
   - F4
   - F5
-  - F11
-  - F12
   - F6
+  - {t: ▽, type: trans}
+  - AC BACK
   - F7
   - F8
   - F9
   - F10
   - LEFT ALT
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - F11
+  - F12
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -136,9 +136,9 @@ layers:
   - Ctl+TAB
   - Alt+F4
   - {t: ▽, type: trans}
-  - AC BACK
+  - {t: ▽, type: trans}
   - UP ARROW
-  - AC FORWARD
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - Gui+P
   - Gui+LEFT ARROW
@@ -146,7 +146,7 @@ layers:
   - Ctl+Gui+LEFT ARROW
   - Ctl+Gui+RIGHT ARROW
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - AC FORWARD
   - LEFT ARROW
   - DOWN ARROW
   - RIGHT ARROW
@@ -158,7 +158,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: Sft+Ctl+1, s: Sft+Ctl+!, type: sym_by_sym}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - AC BACK
   - {t: ▽, type: trans}
   - PAGE UP
   - {t: PAGE DOWN, type: held}
@@ -308,17 +308,17 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - AC BACK
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - AC FORWARD
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
   - '&mkp MB1'
   - '&mkp MB2'
   - {type: held}
@@ -330,7 +330,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - AC BACK
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
