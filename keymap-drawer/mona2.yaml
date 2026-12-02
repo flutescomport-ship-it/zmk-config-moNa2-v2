@@ -9,7 +9,7 @@ layers:
   - Y
   - U
   - I
-  - {t: O, h: '3'}
+  - O
   - P
   - A
   - S
@@ -32,7 +32,7 @@ layers:
   - N
   - M
   - ','
-  - .
+  - {t: ., h: '3'}
   - {t: /, h: RIGHT SHIFT}
   - LEFT CONTROL
   - LEFT WIN
@@ -136,9 +136,9 @@ layers:
   - Ctl+TAB
   - Alt+F4
   - {t: ▽, type: trans}
-  - DELETE
+  - AC BACK
   - UP ARROW
-  - {type: held}
+  - AC FORWARD
   - {t: ▽, type: trans}
   - Gui+P
   - Gui+LEFT ARROW
@@ -161,7 +161,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - PAGE UP
-  - PAGE DOWN
+  - {t: PAGE DOWN, type: held}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -308,9 +308,9 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
+  - AC BACK
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - AC FORWARD
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
