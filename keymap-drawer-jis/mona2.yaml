@@ -69,8 +69,8 @@ layers:
   - {type: held}
   - <
   - '>'
-  - <
-  - '>'
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   - {t: '-', s: '=', type: sym_by_sym}
   - +
   - {t: '1', s: '!', type: sym_by_sym}
