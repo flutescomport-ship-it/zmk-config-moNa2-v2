@@ -24,15 +24,15 @@ layers:
   - {t: '?', h: '2'}
   - {t: Z, h: LEFT SHIFT}
   - {t: X, h: '1'}
-  - C
+  - {t: C, h: '7'}
   - V
   - B
   - {t: ':', s: '*', type: sym_by_sym}
   - {t: ;, s: +, type: sym_by_sym}
   - N
   - M
-  - {t: ',', s: <, type: sym_by_sym}
-  - {t: ., h: '3', s: '>'}
+  - {t: ',', h: '3', s: <}
+  - {t: ., s: '>', type: sym_by_sym}
   - {t: /, h: RIGHT SHIFT, s: '?'}
   - LEFT CONTROL
   - LEFT WIN
@@ -160,8 +160,8 @@ layers:
   - {t: ▽, type: trans}
   - AC BACK
   - {t: ▽, type: trans}
-  - PAGE UP
-  - {t: PAGE DOWN, type: held}
+  - {t: PAGE UP, type: held}
+  - PAGE DOWN
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
